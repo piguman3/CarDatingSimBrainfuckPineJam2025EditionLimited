@@ -186,4 +186,10 @@ bool fsexistsFile(int[] name, int[] currentDir) {
     return ret;
 }
 
+void sleep(int ticks) {
+    f(syssend, "SLEP");
+    write_char(ticks);
+    sysend();
+}
+
 #endif
